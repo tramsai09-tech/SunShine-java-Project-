@@ -1,0 +1,16 @@
+package com.sunshare.enums;
+
+/** Event types triggering in-app user notifications. */
+public enum NotificationType {
+    INSTALLATION_SUBMITTED,
+    INSTALLATION_APPROVED,
+    INSTALLATION_REJECTED,
+    INSTALLATION_CORRECTION_REQUESTED,
+    READING_SUBMITTED,
+    READING_APPROVED,
+    READING_REJECTED,
+    READING_CORRECTION_REQUESTED,
+    ANOMALY_DETECTED,
+    COMMUNITY_ANNOUNCEMENT,
+    PASSWORD_RESET
+}
