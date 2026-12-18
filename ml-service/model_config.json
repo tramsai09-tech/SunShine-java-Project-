@@ -1,0 +1,72 @@
+{
+  "generation": {
+    "selected_model": "Ridge(alpha=5.0)",
+    "prediction_mode": "intensive_rate",
+    "rate_target": "gen_rate",
+    "lag_rate_feature": "prev_gen_rate",
+    "unit_scale_column": "total_capacity_kw",
+    "target": "total_generation_kwh",
+    "model_file": "community_supply_model.pkl",
+    "numeric_features": [
+      "month_sin",
+      "month_cos",
+      "solar_radiation_mj_m2",
+      "cloud_cover_mean_pct",
+      "sunshine_hours_per_day",
+      "humidity_mean_pct",
+      "prev_gen_rate"
+    ],
+    "categorical_features": [],
+    "train_rows": 16,
+    "validation_rows": 4,
+    "test_rows": 4,
+    "walkforward_12m_metrics": {
+      "mae": 333.13,
+      "rmse": 410.52,
+      "r2": 0.7372,
+      "mape_pct": 8.26
+    },
+    "latest_observed_value": 4173.19,
+    "rolling_3m_avg_value": 3937.43,
+    "latest_observed_rate": 3.3655,
+    "rolling_3m_avg_rate": 3.5765,
+    "default_total_houses": 19,
+    "default_total_capacity_kw": 40.0,
+    "reference_latitude": 12.9719,
+    "reference_longitude": 77.5937
+  },
+  "consumption": {
+    "selected_model": "Ridge(alpha=5.0)",
+    "prediction_mode": "intensive_rate",
+    "rate_target": "cons_rate",
+    "lag_rate_feature": "prev_cons_rate",
+    "unit_scale_column": "total_houses",
+    "target": "total_consumption_kwh",
+    "model_file": "community_demand_model.pkl",
+    "numeric_features": [
+      "month_sin",
+      "month_cos",
+      "temp_mean_c",
+      "temp_above_25",
+      "prev_cons_rate"
+    ],
+    "categorical_features": [],
+    "train_rows": 16,
+    "validation_rows": 4,
+    "test_rows": 4,
+    "walkforward_12m_metrics": {
+      "mae": 344.76,
+      "rmse": 390.58,
+      "r2": 0.7589,
+      "mape_pct": 5.52
+    },
+    "latest_observed_value": 5482.78,
+    "rolling_3m_avg_value": 5633.56,
+    "latest_observed_rate": 8.8432,
+    "rolling_3m_avg_rate": 9.5119,
+    "default_total_houses": 19,
+    "default_total_capacity_kw": 40.0,
+    "reference_latitude": 12.9719,
+    "reference_longitude": 77.5937
+  }
+}

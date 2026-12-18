@@ -1,0 +1,284 @@
+{
+  "selected_models": {
+    "generation": "Ridge(alpha=5.0)",
+    "consumption": "Ridge(alpha=5.0)"
+  },
+  "walkforward_12m": {
+    "generation": {
+      "mae": 333.13,
+      "rmse": 410.52,
+      "r2": 0.7372,
+      "mape_pct": 8.26
+    },
+    "consumption": {
+      "mae": 344.76,
+      "rmse": 390.58,
+      "r2": 0.7589,
+      "mape_pct": 5.52
+    }
+  },
+  "comparison": [
+    {
+      "task": "generation",
+      "model": "HistoricalAverageBaseline",
+      "split": "validation",
+      "cv_rmse": NaN,
+      "mae": 666.17,
+      "rmse": 911.6,
+      "r2": -0.3735,
+      "mape_pct": 20.44
+    },
+    {
+      "task": "generation",
+      "model": "HistoricalAverageBaseline",
+      "split": "test",
+      "cv_rmse": NaN,
+      "mae": 883.72,
+      "rmse": 1037.59,
+      "r2": -2.6417,
+      "mape_pct": 27.27
+    },
+    {
+      "task": "generation",
+      "model": "LinearRegression",
+      "split": "validation",
+      "cv_rmse": 1363.84,
+      "mae": 497.92,
+      "rmse": 534.08,
+      "r2": 0.5286,
+      "mape_pct": 13.56
+    },
+    {
+      "task": "generation",
+      "model": "LinearRegression",
+      "split": "test",
+      "cv_rmse": 1363.84,
+      "mae": 254.95,
+      "rmse": 303.2,
+      "r2": 0.689,
+      "mape_pct": 6.8
+    },
+    {
+      "task": "generation",
+      "model": "Ridge(alpha=5.0)",
+      "split": "validation",
+      "cv_rmse": 603.5,
+      "mae": 514.5,
+      "rmse": 551.74,
+      "r2": 0.4969,
+      "mape_pct": 13.86
+    },
+    {
+      "task": "generation",
+      "model": "Ridge(alpha=5.0)",
+      "split": "test",
+      "cv_rmse": 603.5,
+      "mae": 236.9,
+      "rmse": 306.38,
+      "r2": 0.6825,
+      "mape_pct": 6.29
+    },
+    {
+      "task": "generation",
+      "model": "RandomForestRegressor",
+      "split": "validation",
+      "cv_rmse": 733.99,
+      "mae": 554.72,
+      "rmse": 569.33,
+      "r2": 0.4643,
+      "mape_pct": 14.84
+    },
+    {
+      "task": "generation",
+      "model": "RandomForestRegressor",
+      "split": "test",
+      "cv_rmse": 733.99,
+      "mae": 360.07,
+      "rmse": 366.87,
+      "r2": 0.5447,
+      "mape_pct": 10.25
+    },
+    {
+      "task": "generation",
+      "model": "GradientBoostingRegressor",
+      "split": "validation",
+      "cv_rmse": 818.68,
+      "mae": 560.52,
+      "rmse": 633.58,
+      "r2": 0.3365,
+      "mape_pct": 14.56
+    },
+    {
+      "task": "generation",
+      "model": "GradientBoostingRegressor",
+      "split": "test",
+      "cv_rmse": 818.68,
+      "mae": 454.23,
+      "rmse": 482.02,
+      "r2": 0.2141,
+      "mape_pct": 13.42
+    },
+    {
+      "task": "consumption",
+      "model": "HistoricalAverageBaseline",
+      "split": "validation",
+      "cv_rmse": NaN,
+      "mae": 663.78,
+      "rmse": 772.45,
+      "r2": -0.3229,
+      "mape_pct": 9.2
+    },
+    {
+      "task": "consumption",
+      "model": "HistoricalAverageBaseline",
+      "split": "test",
+      "cv_rmse": NaN,
+      "mae": 820.39,
+      "rmse": 853.31,
+      "r2": -12.2159,
+      "mape_pct": 14.63
+    },
+    {
+      "task": "consumption",
+      "model": "LinearRegression",
+      "split": "validation",
+      "cv_rmse": 1740.07,
+      "mae": 453.79,
+      "rmse": 554.54,
+      "r2": 0.3182,
+      "mape_pct": 7.1
+    },
+    {
+      "task": "consumption",
+      "model": "LinearRegression",
+      "split": "test",
+      "cv_rmse": 1740.07,
+      "mae": 717.28,
+      "rmse": 725.66,
+      "r2": -8.5577,
+      "mape_pct": 12.65
+    },
+    {
+      "task": "consumption",
+      "model": "Ridge(alpha=5.0)",
+      "split": "validation",
+      "cv_rmse": 492.22,
+      "mae": 460.31,
+      "rmse": 475.69,
+      "r2": 0.4983,
+      "mape_pct": 6.91
+    },
+    {
+      "task": "consumption",
+      "model": "Ridge(alpha=5.0)",
+      "split": "test",
+      "cv_rmse": 492.22,
+      "mae": 275.17,
+      "rmse": 342.8,
+      "r2": -1.1329,
+      "mape_pct": 4.94
+    },
+    {
+      "task": "consumption",
+      "model": "RandomForestRegressor",
+      "split": "validation",
+      "cv_rmse": 675.09,
+      "mae": 613.57,
+      "rmse": 659.04,
+      "r2": 0.037,
+      "mape_pct": 9.31
+    },
+    {
+      "task": "consumption",
+      "model": "RandomForestRegressor",
+      "split": "test",
+      "cv_rmse": 675.09,
+      "mae": 600.26,
+      "rmse": 616.44,
+      "r2": -5.897,
+      "mape_pct": 10.52
+    },
+    {
+      "task": "consumption",
+      "model": "GradientBoostingRegressor",
+      "split": "validation",
+      "cv_rmse": 660.66,
+      "mae": 595.45,
+      "rmse": 724.72,
+      "r2": -0.1645,
+      "mape_pct": 9.26
+    },
+    {
+      "task": "consumption",
+      "model": "GradientBoostingRegressor",
+      "split": "test",
+      "cv_rmse": 660.66,
+      "mae": 568.08,
+      "rmse": 606.81,
+      "r2": -5.6834,
+      "mape_pct": 9.95
+    }
+  ],
+  "top_features_generation": [
+    {
+      "feature": "prev_gen_rate",
+      "importance": 0.29955631668934946
+    },
+    {
+      "feature": "solar_radiation_mj_m2",
+      "importance": 0.2043580102316152
+    },
+    {
+      "feature": "month_sin",
+      "importance": 0.16339515490040174
+    },
+    {
+      "feature": "cloud_cover_mean_pct",
+      "importance": 0.1549528932400385
+    },
+    {
+      "feature": "humidity_mean_pct",
+      "importance": 0.1121132325952937
+    },
+    {
+      "feature": "month_cos",
+      "importance": 0.04947463706357398
+    },
+    {
+      "feature": "sunshine_hours_per_day",
+      "importance": 0.016149755279727444
+    }
+  ],
+  "top_features_consumption": [
+    {
+      "feature": "temp_mean_c",
+      "importance": 0.30749067469904623
+    },
+    {
+      "feature": "prev_cons_rate",
+      "importance": 0.2827090166399866
+    },
+    {
+      "feature": "month_cos",
+      "importance": 0.22064909201042743
+    },
+    {
+      "feature": "month_sin",
+      "importance": 0.13444765221290061
+    },
+    {
+      "feature": "temp_above_25",
+      "importance": 0.05470356443763907
+    }
+  ],
+  "plots_generated": [
+    "01_actual_vs_predicted_generation.png",
+    "02_actual_vs_predicted_consumption.png",
+    "03_generation_prediction_error.png",
+    "04_consumption_prediction_error.png",
+    "05_feature_importance_generation.png",
+    "06_feature_importance_consumption.png",
+    "07_weather_feature_correlation.png",
+    "08_model_performance_comparison.png"
+  ]
+}

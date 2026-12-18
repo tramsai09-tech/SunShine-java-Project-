@@ -1,0 +1,125 @@
+{
+  "raw_shape": {
+    "rows": 480,
+    "columns": 19
+  },
+  "columns": [
+    "house_id",
+    "installation_id",
+    "building_block",
+    "flat_number",
+    "role",
+    "installation_type",
+    "capacity_kw",
+    "commissioned_on",
+    "period_start",
+    "period_end",
+    "year",
+    "month",
+    "days_in_period",
+    "generation_kwh",
+    "consumption_kwh",
+    "is_anomaly",
+    "anomaly_reason",
+    "net_energy_kwh",
+    "capacity_factor"
+  ],
+  "date_range": {
+    "min_period_start": "2025-01-01 00:00:00",
+    "max_period_end": "2026-12-31 00:00:00",
+    "granularity": "monthly",
+    "distinct_months": 24
+  },
+  "missing_values": {
+    "house_id": 0,
+    "installation_id": 0,
+    "building_block": 0,
+    "flat_number": 0,
+    "role": 0,
+    "installation_type": 0,
+    "capacity_kw": 0,
+    "commissioned_on": 336,
+    "period_start": 0,
+    "period_end": 0,
+    "year": 0,
+    "month": 0,
+    "days_in_period": 0,
+    "generation_kwh": 0,
+    "consumption_kwh": 0,
+    "is_anomaly": 0,
+    "anomaly_reason": 0,
+    "net_energy_kwh": 0,
+    "capacity_factor": 0
+  },
+  "duplicates": {
+    "exact_row_duplicates": 0,
+    "house_period_key_duplicates": 0
+  },
+  "anomaly_summary": {
+    "total_anomalies": 18,
+    "clean_rows": 462,
+    "breakdown": {
+      "NORMAL": 462,
+      "NEAR_ZERO_CONSUMPTION": 6,
+      "UNUSUAL_CONSUMPTION_SPIKE": 5,
+      "SUDDEN_GENERATION_DROP": 4,
+      "GENERATION_EXCEEDS_CAPACITY_THRESHOLD": 3
+    }
+  },
+  "iqr_outliers_raw": {
+    "generation_kwh_prosumers": 2,
+    "consumption_kwh_all": 6
+  },
+  "location_and_community": {
+    "building_blocks": {
+      "Block A": 120,
+      "Block B": 120,
+      "Block C": 120,
+      "Block D": 120
+    },
+    "roles": {
+      "CONSUMER": 336,
+      "PROSUMER": 144
+    },
+    "unique_houses": 20,
+    "unique_installations": 6,
+    "missing_dataset_fields": [
+      "latitude/longitude/city (anchored to Bengaluru reference coordinates for weather lookup)",
+      "observed weather variables (sourced via Open-Meteo Historical Archive API)",
+      "daily/hourly timestamps (source data is monthly billing periods)"
+    ]
+  },
+  "target_summary_clean_house_level": {
+    "generation_kwh_mean": 224.13,
+    "generation_kwh_max": 1319.91,
+    "consumption_kwh_mean": 334.02,
+    "consumption_kwh_max": 730.32
+  },
+  "community_monthly_summary": {
+    "rows": 24,
+    "weather_source": "Open-Meteo Archive",
+    "reference_location": "Bengaluru, India",
+    "latitude": 12.9719,
+    "longitude": 77.5937,
+    "total_generation_kwh_mean": 4314.48,
+    "total_consumption_kwh_mean": 6429.82,
+    "generation_weather_correlations": {
+      "temp_mean_c": 0.5206,
+      "humidity_mean_pct": -0.5786,
+      "cloud_cover_mean_pct": -0.5867,
+      "solar_radiation_mj_m2": 0.5522,
+      "sunshine_hours_per_day": 0.509,
+      "rainfall_mm_per_day": -0.2636,
+      "wind_speed_ms": -0.4185
+    },
+    "consumption_weather_correlations": {
+      "temp_mean_c": 0.6645,
+      "humidity_mean_pct": -0.0589,
+      "cloud_cover_mean_pct": 0.0112,
+      "solar_radiation_mj_m2": 0.3388,
+      "sunshine_hours_per_day": 0.2193,
+      "rainfall_mm_per_day": 0.2748,
+      "wind_speed_ms": -0.0454
+    }
+  }
+}
